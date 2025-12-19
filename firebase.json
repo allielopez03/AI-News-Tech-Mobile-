@@ -1,0 +1,28 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "finance-tracker-f6e16",
+          "appId": "1:160905946954:android:c2f22c7435ba1540a403b3",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "finance-tracker-f6e16",
+          "configurations": {
+            "android": "1:160905946954:android:c2f22c7435ba1540a403b3",
+            "web": "1:160905946954:web:4753df1b4c53d1bfa403b3"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "database": "(default)",
+    "location": "nam5",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}
